@@ -7,5 +7,5 @@ terraform {
 }
 
 inputs = {
-  prefix = "demo"
+  prefix = "remote-demo"
 }
